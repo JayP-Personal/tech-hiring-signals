@@ -1,6 +1,6 @@
 # 0001. Use Airflow, Snowflake, dbt and Tableau as the data stack
 
-- **Status:** Superceded by 0004
+- **Status:** Accepted / Snowflake superseded by mazon S3 and Duck DB in ADR 0004
 - **Date:** 2026-10-05
 
 ## Context
