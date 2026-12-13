@@ -1,6 +1,6 @@
 # 0001. Use Airflow, Snowflake, dbt and Tableau as the data stack
 
-- **Status:** Accepted
+- **Status:** Superceded by 0004
 - **Date:** 2026-10-05
 
 ## Context
