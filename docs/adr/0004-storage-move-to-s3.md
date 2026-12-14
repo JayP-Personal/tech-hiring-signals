@@ -1,6 +1,6 @@
 # 0004. Storage Move to S3
 
-- **Status:** Proposed / Supersedes ADR 0001
+- **Status:** Accepted / Supersedes teh storage choice from ADR 0001
 - **Date:** 2026-12-12
 
 ## Context
@@ -15,4 +15,4 @@ Snowflake free trial ended, and this project is intended to be $0 cost, so need 
 Option 2. Zero cost is necessary, and I still get some experience with AWS.  Raw JSON files land in S3 and are never changed. DuckDB reads them directly; dbt builds the staging and mart tablesin a local DuckDB file; Airflow still orchestrates. 
 
 ## Consequences
-After 6 months or budget depletion in AWS, data will need to be synced to local storage before these deadlines are reached. A budget alert will be necessary.
+After 6 months or budget depletion in AWS, data will need to be synced to local storage before these deadlines are reached. A budget alert will be necessary in AWS. Local storage means backups will be necessary. 
