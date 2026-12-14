@@ -17,6 +17,7 @@ Company job boards only show what's open today. Once a role is filled or pulled,
 _Coming in v0.5. This section will lead with the headline result, one chart, and a link to the dashboard._
 
 ## Architecture
+**Note storage change to S3 upcoming. See ADR 0004**
 
 ```
 Public job boards ──► Airflow (daily) ──► Snowflake RAW ──► dbt (staging → marts) ──► Tableau
